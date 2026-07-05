@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;0,6..96,700;1,6..96,400;1,6..96,500&family=Manrope:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #F9FAFB;
+  --foreground: #1F2937;
+  --card: #FFFFFF;
+  --card-foreground: #1F2937;
+  --popover: #FFFFFF;
+  --popover-foreground: #1F2937;
+  --primary: #064E3B;
+  --primary-foreground: #FFFFFF;
+  --secondary: #D4AF37;
+  --secondary-foreground: #FFFFFF;
+  --muted: #F3F4F6;
+  --muted-foreground: #6B7280;
+  --accent: #F59E0B;
+  --accent-foreground: #1F2937;
+  --destructive: #DC2626;
+  --border: #E5E7EB;
+  --input: #E5E7EB;
+  --ring: #064E3B;
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+  body {
+    @apply bg-gray-50 text-gray-900;
+    font-feature-settings: "rounding" 1;
+    font-family: 'Manrope', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Bodoni Moda', serif;
+  }
+}
+
+@layer components {
+  .glass-effect {
+    @apply bg-white/80 backdrop-blur-xl;
+  }
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.text-gold { color: #D4AF37; }
+.bg-gold { background-color: #D4AF37; }
+.text-emerald { color: #064E3B; }
+.bg-emerald { background-color: #064E3B; }
+.text-amber { color: #F59E0B; }
+.bg-amber { background-color: #F59E0B; }
+.text-charcoal { color: #1F2937; }
+.bg-charcoal { background-color: #1F2937; }
+
+.glass-effect {
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.shadow-emerald {
+  box-shadow: 0 4px 24px rgba(6, 78, 59, 0.12);
+}
+
+.shadow-gold {
+  box-shadow: 0 2px 12px rgba(212, 175, 55, 0.2);
+}
+
+.star-glow {
+  filter: drop-shadow(0 0 4px rgba(245, 158, 11, 0.4));
+}
